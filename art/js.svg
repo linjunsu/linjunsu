@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 34" width="140" height="34">
+  <title>JavaScript</title>
+  <rect x=".5" y=".5" width="139" height="33" rx="9" fill="#fff7dc" stroke="#f2e0a9"/>
+  <rect x="7" y="6" width="22" height="22" rx="5" fill="#886014"/>
+  <text x="18" y="21.5" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="13" fill="white">JS</text>
+  <text x="36" y="22" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#886014">JavaScript</text>
+  <path d="M121 21l9-9m-8 0h8v8" fill="none" stroke="#886014" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

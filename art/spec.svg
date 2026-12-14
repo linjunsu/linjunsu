@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>调用规格</title>
+  <rect width="48" height="48" rx="12" fill="#d8f1e9"/>
+  <g fill="none" stroke="#195b58" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 9h13l7 7v21H12V9h4zm12 1v8h7M20 22l-4 4 4 4m8-8 4 4-4 4m-3-9-2 10"/>
+  </g>
+</svg>

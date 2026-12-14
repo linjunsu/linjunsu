@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>分析面板</title>
+  <rect width="48" height="48" rx="12" fill="#ffe8d2"/>
+  <g fill="none" stroke="#934422" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 9v29h31M15 32v-6m10 6V20m10 12V16M14 20l8-8 5 2 9-7"/>
+  </g>
+</svg>

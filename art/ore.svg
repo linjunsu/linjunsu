@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>矿业日报</title>
+  <rect width="48" height="48" rx="12" fill="#f1e6fb"/>
+  <g fill="none" stroke="#67408d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 36l14-25 9 16 5-9 10 18zm9-16 5 3 5-3m4 7-5 9"/><circle cx="32" cy="11" r="3"/>
+  </g>
+</svg>

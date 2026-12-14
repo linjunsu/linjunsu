@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 143 34" width="143" height="34">
+  <title>TypeScript</title>
+  <rect x=".5" y=".5" width="142" height="33" rx="9" fill="#e8f6ff" stroke="#c7e7fa"/>
+  <rect x="7" y="6" width="22" height="22" rx="5" fill="#135b85"/>
+  <text x="18" y="21.5" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="13" fill="white">TS</text>
+  <text x="36" y="22" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#135b85">TypeScript</text>
+  <path d="M124 21l9-9m-8 0h8v8" fill="none" stroke="#135b85" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 117 34" width="117" height="34">
+  <title>Python</title>
+  <rect x=".5" y=".5" width="116" height="33" rx="9" fill="#e9f8f2" stroke="#c7e8dc"/>
+  <rect x="7" y="6" width="22" height="22" rx="5" fill="#2f695a"/>
+  <text x="18" y="21.5" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" font-size="13" fill="white">Py</text>
+  <text x="36" y="22" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#2f695a">Python</text>
+  <path d="M98 21l9-9m-8 0h8v8" fill="none" stroke="#2f695a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 144" width="320" height="144">
+  <title>点一下 Windows 通知，回到对应的终端分屏</title>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#d79c72" opacity=".55"/></pattern>
+  </defs>
+  <rect width="320" height="144" rx="15" fill="#ffebd7"/>
+  <rect width="320" height="144" rx="15" fill="url(#dots)"/>
+  <g stroke="#483736" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="43" y="26" width="176" height="94" rx="11" fill="#d78b65"/>
+    <rect x="38" y="21" width="176" height="94" rx="11" fill="#fffdf6"/>
+    <path d="M39 41h174M126 42v73"/>
+    <path d="M51 31h.2m9 0h.2m9 0h.2" stroke-width="5"/>
+    <path d="M54 59l7 6-7 6m14 0h13m-27 13h48M54 96h32" fill="none" stroke="#b7937c" stroke-width="4"/>
+    <rect x="133" y="48" width="74" height="60" rx="6" fill="#ffcc95" stroke="#de7641"/>
+    <path d="M147 61l6 5-6 5m14 0h12" fill="none"/>
+    <rect x="159" y="71" width="119" height="53" rx="10" fill="#d68b63"/>
+    <rect x="155" y="66" width="119" height="53" rx="10" fill="#fffdf6"/>
+    <path d="M166 99c8-7 0-18 12-21v-3h3v3c12 3 4 14 12 21zm9 4q4 6 9 0" fill="#ffbb56"/>
+    <path d="M205 84h48m-48 14h28" stroke-width="4"/>
+    <path d="M237 96l32 12-13 5 9 12-7 5-8-13-8 11z" fill="white"/>
+    <path d="M233 48l8-14m4 21 18-8m-36-12 1-10" stroke="#d46536" stroke-width="4"/>
+  </g>
+</svg>
