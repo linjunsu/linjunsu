@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300">
-  <title>linjunsu · 湖畔</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 536" width="1200" height="536">
+  <title>linjunsu · ljs-dev，让四款编程助手共用一套中文开发规范</title>
   <style>
     .stars { display: none }
+    .paper { fill: #e4f4ed }
+    .title { fill: #123f44 }
+    .subtitle { fill: #2c6764 }
+    .signal { stroke: #24837a }
+    .node { fill: #fcfffc; stroke: #abcfc6; stroke-width: 2 }
+    .tools { fill: #23454b }
     @media (prefers-color-scheme: dark) {
       #sky stop:nth-child(1) { stop-color: #162449 }
       #sky stop:nth-child(2) { stop-color: #496297 }
@@ -23,6 +29,11 @@
       .shore { fill: #1d2c50 }
       .foreground { fill: #101d36 }
       .deck { fill: #664f55 }
+      .paper { fill: #1a2b45 }
+      .title, .tools { fill: #eff7ff }
+      .subtitle { fill: #b5d7ed }
+      .node { fill: #263c5d; stroke: #526987 }
+      .signal { stroke: #8ac9c8 }
     }
     @media (prefers-reduced-motion: no-preference) {
       .clouds { animation: drift 23s ease-in-out infinite alternate }
@@ -49,7 +60,7 @@
     </linearGradient>
     <path id="fir" d="M0 0l-5 19 3-1-7 15 5-2-9 17 6-2-10 19 15-4v8h4v-8l14 4-9-19 6 2-9-17 5 2-7-15 3 1Z"/>
     <path id="bird" d="M0 0q10 0 15 8Q20-4 35-6 22-1 16 13 8 4 0 0"/>
-    <clipPath id="edge"><rect width="1200" height="300" rx="18"/></clipPath>
+    <clipPath id="edge"><rect width="1200" height="536" rx="20"/></clipPath>
   </defs>
   <g clip-path="url(#edge)">
     <path fill="url(#sky)" d="M0 0h1200v210H0z"/>
@@ -97,6 +108,33 @@
     <g class="name" fill="#183c42" font-family="Georgia, 'Times New Roman', serif">
       <text x="113" y="113" font-size="94" font-weight="bold" letter-spacing="-4">linjunsu<tspan fill="#cb623d">.</tspan></text>
       <text x="120" y="155" font-family="Consolas, monospace" font-size="22" letter-spacing="2">AI TOOLS / TERMINAL</text>
+    </g>
+    <path class="paper" d="M0 300H1200V536H0Z"/>
+    <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+      <text class="title" x="48" y="394" font-family="Consolas,monospace" font-weight="bold" font-size="77" letter-spacing="-3">ljs-dev</text>
+      <path d="M354 383l33-33m-30 0h30v30" stroke="#da7951" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text class="title" x="52" y="448" font-size="30" font-weight="bold">四款编程助手，一套中文开发规范</text>
+      <text class="subtitle" x="53" y="494" font-size="24">7 项按需技能　·　一个终端里协作与验收</text>
+      <g class="signal" fill="none" stroke-width="3" stroke-dasharray="5 7" stroke-linecap="round">
+        <path d="M755 373h38q21 0 21 23v45q0 23-21 23h-38M942 373h-40q-20 0-20 23v45q0 23 20 23h40M814 419h68"/>
+      </g>
+      <g class="node">
+        <rect x="559" y="340" width="209" height="66" rx="13"/>
+        <rect x="559" y="431" width="209" height="66" rx="13"/>
+        <rect x="925" y="340" width="239" height="66" rx="13"/>
+        <rect x="925" y="431" width="239" height="66" rx="13"/>
+      </g>
+      <g font-size="22" font-weight="600" text-anchor="middle" class="tools">
+        <text x="664" y="381">Claude Code</text><text x="664" y="472">Codex</text>
+        <text x="1045" y="381">Antigravity CLI</text><text x="1045" y="472">DeepSeek Harness</text>
+      </g>
+      <g transform="translate(847 419) rotate(-6)" stroke="#174c50" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="-40" y="-50" width="90" height="112" rx="10" fill="#61b39f"/>
+        <rect x="-46" y="-57" width="90" height="112" rx="10" fill="#fffdf8"/>
+        <rect x="-23" y="-64" width="44" height="19" rx="6" fill="#ffb473"/>
+        <path d="M-11-55H8M-4-23h32M-4 3h25M-4 29h30"/>
+        <path d="M-32-23l6 6 11-13M-32 3l6 6 11-13M-32 29l6 6 11-13" fill="none" stroke="#238571" stroke-width="4.6"/>
+      </g>
     </g>
   </g>
 </svg>
