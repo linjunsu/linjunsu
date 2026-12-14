@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300">
+  <title>linjunsu · 湖边的黄昏</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b4d2d0"/><stop offset=".54" stop-color="#ffebcf"/><stop offset="1" stop-color="#ffb785"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#ffdbad"/><stop offset=".34" stop-color="#c4d4c3"/><stop offset="1" stop-color="#6c9c9e"/>
+    </linearGradient>
+    <path id="fir" d="M0 0l-5 19 3-1-7 15 5-2-9 17 6-2-10 19 15-4v8h4v-8l14 4-9-19 6 2-9-17 5 2-7-15 3 1Z"/>
+    <path id="bird" d="M0 0q10 0 15 8Q20-4 35-6 22-1 16 13 8 4 0 0"/>
+    <clipPath id="edge"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <path fill="url(#sky)" d="M0 0h1200v210H0z"/>
+    <circle fill="#fffbdc" cx="841" cy="127" r="60"/>
+    <path fill="#fff5db" opacity=".7" d="M473 85l115-6 44-8 133 5-86 4-28 5zm395 16 88-8 127 2-106 6zM90 35l153-10 95 4-126 3z"/>
+    <path fill="#dcbda5" d="M0 179l151-22 108 31 121-13 87 8 144-53 28 4 65-22 24 7 14-3 82 44 42 7 143-65 191 43v62H0Z"/>
+    <path fill="#fff0d6" d="M610 131l29 3 65-22 24 7 14-3 40 22-36-12-12 6-26-10-35 20 4-10-35 9z"/>
+    <path fill="#93b2ac" d="M0 149l94 26 83 1 66 13 118-8 81-17 49 4 83-22 56 10 47-8 116 34 87-9 63-35 32 4 93-45 132-35v144H0Z"/>
+    <path fill="#598689" d="M0 165q74 5 119 23l100 11 112-3 90-13 76 4 56-12 95 4 83 20 80 2 98-15 91-29 71-9 129-36v97H0Z"/>
+    <path fill="url(#lake)" d="M0 201h1200v99H0z"/>
+    <path fill="#fff5ca" d="M754 202h172l-90 4 54 3-90 4 55 3-109 2 81 4 48 1-30 4 78 2-118 3-35 5 97 2-50 3 73 5-128 2 80 6 56 5-154 3 80 3 44 5-95 3z"/>
+    <path fill="none" stroke="#fff5d7" stroke-width="2" opacity=".72" d="M197 228h105m-9-7h67m195-9h97m-40 21h130m-290 16h76m164 16h54m160-50h81m-450 58h106m65 11h140"/>
+    <g fill="#335c60">
+      <path d="M0 154l114 43 121 11 213 5-173 8L0 214zm1200-88-89 64-67 24-77 33-83 14 316 4z"/>
+      <use xlink:href="#fir" transform="translate(29 66) scale(1.65)"/><use xlink:href="#fir" x="63" y="112"/>
+      <use xlink:href="#fir" x="1046" y="92"/><use xlink:href="#fir" x="1019" y="116"/><use xlink:href="#fir" x="992" y="122"/>
+      <use xlink:href="#bird" x="575" y="68"/><use xlink:href="#bird" transform="translate(623 47) scale(.7)"/><use xlink:href="#bird" transform="translate(648 74) scale(.45)"/>
+    </g>
+    <g fill="#193d43">
+      <path d="M0 183q63 4 149 47l94 13 125 9 93 26 101 22H0zm1200-50-61 28-39 23-60 16-57 10 217 10z"/>
+      <use xlink:href="#fir" transform="translate(1187 -43) scale(3.7)"/><use xlink:href="#fir" transform="translate(1125 39) scale(2.4)"/>
+      <use xlink:href="#fir" transform="translate(1078 101) scale(1.48)"/>
+      <use xlink:href="#fir" transform="translate(0 71) scale(2.7)"/><use xlink:href="#fir" transform="translate(65 139) scale(1.4)"/><use xlink:href="#fir" x="103" y="165"/>
+      <path d="M969 249h231v51H930l7-9 40-25h-16z"/>
+      <path fill="#a16e50" d="M970 249h230v4H965zm-8 7h238v6H954zm-11 9h249v8H938zm-17 11h266v11H917zm-22 14h288v10H895z"/>
+      <path d="M952 263h16v37h-16zm36 0h12v37h-12z"/>
+    </g>
+    <g fill="#152d33">
+      <ellipse cx="1045" cy="259" rx="49" ry="5" opacity=".6"/>
+      <path d="M1007 256q-4-20 9-39l-6-11-1-21 14 10q7-2 15 0l12-11 1 22-5 11q22 33 5 41z"/>
+      <path d="M1040 251c42 18 59-13 70 9 6 13-17 20-1 31" fill="none" stroke="#152d33" stroke-width="9" stroke-linecap="round"/>
+      <path fill="#ec9058" d="M1014 215q13 5 34-1l1 6q-18 6-35 1l-15 12-22-2 20-3z"/>
+    </g>
+    <g fill="#183c42" font-family="Georgia, 'Times New Roman', serif">
+      <text x="113" y="113" font-size="94" font-weight="bold" letter-spacing="-4">linjunsu<tspan fill="#cb623d">.</tspan></text>
+      <text x="120" y="155" font-family="monospace" font-size="20" letter-spacing="3">AI TOOLS / TERMINAL</text>
+    </g>
+  </g>
+</svg>
