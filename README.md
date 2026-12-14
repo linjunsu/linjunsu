@@ -1,53 +1,52 @@
-![linjunsu · AI 开发工具与数据应用](lakeside.svg)
+![linjunsu · AI 编程工具与终端配置](lakeside.svg)
 
 <p align="center">
   <a href="https://github.com/linjunsu/claude-code-toast/blob/main/focus.ps1"><img src="art/ps.svg" alt="PowerShell · 终端窗口定位" title="看我怎么找回终端窗口" height="32"></a>&nbsp;
   <a href="https://github.com/linjunsu/dsh-relay-check/blob/main/src/protocols.mjs"><img src="art/js.svg" alt="JavaScript · 三种 API 协议" title="看三种 API 协议怎么接" height="32"></a>&nbsp;
-  <a href="https://github.com/linjunsu/ai-stock-analysis-panel/blob/main/src/lib/analysis.ts"><img src="art/ts.svg" alt="TypeScript · 行情分析" title="看行情分析的实现" height="32"></a>&nbsp;
-  <a href="https://github.com/linjunsu/mining-daily-report/blob/main/agent/workflow.py"><img src="art/py.svg" alt="Python · 矿业日报工作流" title="看日报生成流程" height="32"></a>
+  <a href="https://github.com/linjunsu/claude-code-kit/blob/main/源文件/local-mods/self-compact/hooks/register.ts"><img src="art/ts.svg" alt="TypeScript · 上下文压缩" title="看压缩后怎么继续任务" height="32"></a>&nbsp;
+  <a href="https://github.com/linjunsu/agy-progress/blob/main/源文件/hooks/silent_turn_nudge.py"><img src="art/py.svg" alt="Python · 静默进度提醒" title="看静默提醒的触发条件" height="32"></a>
 </p>
 
-## 我怎么和 AI 一起写代码
+## AI 在干活，还是卡住了？
 
-我喜欢在一个终端里说清需求，让助手分头干活。轮到我做决定时，点一下通知就能回来。
+不想隔几分钟就问一句「做完没」，我给常用的两个编程助手都加了进度提示。
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/linjunsu/ljs-dev"><img src="art/rules.svg" width="100%" alt="四个助手共用一张验收清单"></a>
-      <h3><a href="https://github.com/linjunsu/ljs-dev">ljs-dev</a></h3>
-      <p>四款助手共用一套中文开发规范，换工具也能沿用同一套验收标准。</p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/linjunsu/claude-code-kit"><img src="https://raw.githubusercontent.com/linjunsu/claude-code-kit/main/preview.svg" alt="Claude Code 状态栏和两个子任务的显示示意" width="100%"></a>
+      <h3><a href="https://github.com/linjunsu/claude-code-kit">Claude Code 配置手册</a></h3>
+      <p>看每个子任务在忙什么、上下文用了多少。长对话压缩后，还能带着最初的要求接着做。</p>
+      <a href="https://github.com/linjunsu/claude-code-kit/blob/main/01_状态栏显示配置.md">状态栏</a> · <a href="https://github.com/linjunsu/claude-code-kit/blob/main/02_子agent插件配置.md">子任务行</a> · <a href="https://github.com/linjunsu/claude-code-kit/blob/main/03_EasyRead回复模式配置.md">EasyRead</a> · <a href="https://github.com/linjunsu/claude-code-kit/blob/main/04_压缩插件配置.md">压缩续做</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/linjunsu/agy-progress"><img src="https://raw.githubusercontent.com/linjunsu/agy-progress/main/preview.svg" alt="Antigravity 在工具调用之间简短汇报进度的示意" width="100%"></a>
+      <h3><a href="https://github.com/linjunsu/agy-progress">Antigravity 边做边报</a></h3>
+      <p>工具跑了好几轮，聊天框还没动静？下次调用模型时，提醒它说一句进展，接着干。</p>
+      <a href="https://github.com/linjunsu/agy-progress/blob/main/配置说明.md">配置步骤</a> · <a href="https://github.com/linjunsu/agy-progress/blob/main/源文件/规则片段_边做边报.md">中文规则</a> · <a href="https://github.com/linjunsu/agy-progress/blob/main/配置说明.md#可调阈值">调整提醒频率</a>
+    </td>
+  </tr>
+</table>
+
+## 我的终端工具
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/linjunsu/ljs-dev"><img src="art/rules.svg" width="110" align="right" alt="共用验收清单"><strong>ljs-dev</strong></a>
+      <p>四款编程助手共用一套中文开发规范。换个工具，不用重讲一遍。</p>
       <a href="https://github.com/linjunsu/ljs-dev#从一条需求开始">看需求示例</a> · <a href="https://github.com/linjunsu/ljs-dev#安装与更新">安装</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/linjunsu/cc-plugin-codex"><img src="art/pair.svg" width="100%" alt="Codex 验收 Claude Code 的实现"></a>
-      <h3><a href="https://github.com/linjunsu/cc-plugin-codex">cc-plugin-codex</a></h3>
-      <p>Codex 拆任务，Claude Code 写代码，再由 Codex 检查改动、跑测试。</p>
-      <a href="https://github.com/linjunsu/cc-plugin-codex/blob/main/README.zh-CN.md#快速开始">中文上手指南</a> · <a href="https://github.com/linjunsu/cc-plugin-codex/blob/main/README.zh-CN.md#工具日志">日志</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/linjunsu/claude-code-toast"><img src="art/toast.svg" width="100%" alt="点击通知跳回原来的终端分屏"></a>
-      <h3><a href="https://github.com/linjunsu/claude-code-toast">claude-code-toast</a></h3>
-      <p>点一下 Windows 通知，直接回到 Warp 标签页或 Pebrel 分屏。</p>
+    <td width="50%" valign="top">
+      <a href="https://github.com/linjunsu/claude-code-toast"><img src="art/toast.svg" width="110" align="right" alt="Windows 通知"><strong>claude-code-toast</strong></a>
+      <p>等我确认时，点一下 Windows 通知就能回到对应的终端窗口。</p>
       <a href="https://github.com/linjunsu/claude-code-toast#行为">通知规则</a> · <a href="https://github.com/linjunsu/claude-code-toast#手动安装">安装</a>
     </td>
   </tr>
 </table>
 
-## 模型调用与数据应用
+## DeepSeek 调用笔记
 
 <img src="art/spec.svg" width="26" align="absmiddle" alt="">　[**DeepSeek V4 调用规格**](https://github.com/linjunsu/dsh-peak-call)　给开发者一份请求指南，给程序一份 [JSON 字段定义](https://github.com/linjunsu/dsh-peak-call/blob/main/minimal-surface.json)。
 
 <img src="art/relay.svg" width="26" align="absmiddle" alt="">　[**DeepSeek 中转检查**](https://github.com/linjunsu/dsh-relay-check)　并排比较多个接口的响应，判断模型是否可能降级。[演示模式说明](https://github.com/linjunsu/dsh-relay-check#网页界面)
-
-<img src="art/stock.svg" width="26" align="absmiddle" alt="">　[**股票分析面板**](https://github.com/linjunsu/ai-stock-analysis-panel)　把 Tushare 行情、价格走势和历次 AI 分析放在[同一个面板](https://github.com/linjunsu/ai-stock-analysis-panel#项目预览)。
-
-<img src="art/ore.svg" width="26" align="absmiddle" alt="">　[**矿业日报**](https://github.com/linjunsu/mining-daily-report)　用三个 MCP 服务汇总新闻、矿产报告和价格。[读一份锂矿简报](https://github.com/linjunsu/mining-daily-report/blob/main/examples/pilbara-report.md)（模拟数据）
-
-<details>
-  <summary>预览中转检查工具与股票分析面板（演示数据）</summary>
-  <p align="center">
-    <a href="https://github.com/linjunsu/dsh-relay-check/blob/main/docs/screenshot.png"><img src="https://raw.githubusercontent.com/linjunsu/dsh-relay-check/main/docs/screenshot.png" width="33%" align="top" alt="DeepSeek 中转检查工具，演示数据"></a>
-    <a href="https://github.com/linjunsu/ai-stock-analysis-panel/blob/main/docs/assets/ai-stock-analysis-panel.png"><img src="https://raw.githubusercontent.com/linjunsu/ai-stock-analysis-panel/main/docs/assets/ai-stock-analysis-panel.png" width="62%" align="top" alt="股票分析面板，行情与历史记录"></a>
-  </p>
-</details>
