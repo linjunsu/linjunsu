@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-labelledby="title desc">
+  <title id="title">Token Lite · AI 用量和剩余额度</title>
+  <desc id="desc">来自项目公开预览的七天剩余额度示例。Claude 82%，Codex 64%，Antigravity 74%。</desc>
+  <style>
+    .paper { fill: #e8effd }
+    .ink { fill: #182f54 }
+    .hint { fill: #385779 }
+    .panel { fill: #fcfdff; stroke: #bfcee5 }
+    .track { stroke: #e5ebf4 }
+    .claude { stroke: #df7854 }
+    .codex { stroke: #293f60 }
+    .agy { stroke: #4382e5 }
+    .mark { stroke: #3770ca }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #172943 }
+      .ink { fill: #f0f5ff }
+      .hint { fill: #bdd4f0 }
+      .panel { fill: #1f3554; stroke: #475f80 }
+      .track { stroke: #3c5270 }
+      .claude { stroke: #ff996f }
+      .codex { stroke: #cddbee }
+      .agy { stroke: #79b2ff }
+      .mark { stroke: #8bc1ff }
+    }
+  </style>
+  <defs>
+    <linearGradient id="logo" x2="1" y2="1">
+      <stop stop-color="#313945"/><stop offset="1" stop-color="#101319"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" x="6" y="6" fill="#7da8e8" opacity=".19" rx="2.8"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="236" rx="20" class="paper"/>
+  <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+    <g transform="translate(52 40)">
+      <rect width="62" height="62" rx="14" fill="url(#logo)"/>
+      <path d="M14 22 32 11 42 17V23L18 37 14 35Z" fill="#fff"/>
+      <path d="M15 42 43 26 48 29V40L30 51Z" fill="#e5ebf2"/>
+      <circle cx="47" cy="22" r="2.7" fill="#76afff"/>
+    </g>
+    <text x="131" y="93" font-size="64" font-weight="700" letter-spacing="-2.3" class="ink">Token Lite</text>
+    <path d="M448 82l31-31m-28 0h28v28" stroke-width="7" class="mark" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+    <text x="52" y="150" font-size="30" font-weight="700" class="ink">用了多少 Token，还剩多少额度？</text>
+    <text x="53" y="196" font-size="24" class="hint">Windows 11 任务栏　·　macOS 菜单栏</text>
+    <path d="M537 37h50v158h-50zM815 2h335q46 0 46 24v187h-56V31H815Z" fill="url(#grid)"/>
+    <rect class="panel" x="563" y="18" width="599" height="200" rx="23" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text x="862" y="54" font-size="21" class="hint">7 天剩余额度示例</text>
+      <g fill="none" stroke-width="9" stroke-linecap="round">
+        <g class="track">
+          <circle cx="677" cy="116" r="42"/><circle cx="862" cy="116" r="42"/><circle cx="1047" cy="116" r="42"/>
+        </g>
+        <circle class="claude" transform="translate(677 116) rotate(-90)" r="42" pathLength="100" stroke-dasharray="82 100"/>
+        <circle class="codex" transform="translate(862 116) rotate(-90)" r="42" pathLength="100" stroke-dasharray="64 100"/>
+        <circle class="agy" transform="translate(1047 116) rotate(-90)" r="42" pathLength="100" stroke-dasharray="74 100"/>
+      </g>
+      <g class="ink" font-size="25" font-weight="700">
+        <text x="677" y="125">82%</text><text x="862" y="125">64%</text><text x="1047" y="125">74%</text>
+      </g>
+      <g class="ink" font-size="22" font-weight="600">
+        <text x="677" y="195">Claude</text><text x="862" y="195">Codex</text><text x="1047" y="195">Antigravity</text>
+      </g>
+    </g>
+  </g>
+</svg>
